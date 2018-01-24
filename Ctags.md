@@ -1,0 +1,1 @@
+You can find a [tutorial on ctags for vim for developing, as I want it to be) in here](https://courses.cs.washington.edu/courses/cse451/10au/tutorials/tutorial_ctags.html)
